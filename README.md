@@ -45,3 +45,4 @@ This is a frontend-only demonstration. Cart and order history are held in browse
 
 ## Suggested next development phase
 Add a secure backend/API, persistent database, customer authentication, payment provider, inventory synchronization, ERP/WMS/TMS integration, live shipment tracking, server-side validation, monitoring, and automated tests before production use.
+# freshdirect-frontend
